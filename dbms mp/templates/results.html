@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+    <div class="card">
+        <h2>Election Results</h2>
+        {% if not vote_counts %}
+            <p>No votes have been cast yet.</p>
+        {% else %}
+            <p>Here are the current vote counts:</p>
+            <ul>
+            {% for candidate, count in results %}
+                <li><strong>{{ candidate }}:</strong> {{ count }} vote(s)</li>
+            {% endfor %}
+            </ul>
+            <h3 class="winner">🏆 Winner: {{ results[0][0] }}</h3>
+        {% endif %}
+    </div>
+{% endblock %}

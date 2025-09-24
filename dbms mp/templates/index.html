@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+    <div class="card">
+        <h1>Welcome to the Simple E-Voting System</h1>
+        <p>Please register to create an account or log in to cast your vote.</p>
+        <div class="actions">
+            <a href="{{ url_for('register') }}" class="button">Register Now</a>
+            <a href="{{ url_for('login') }}" class="button">Login to Vote</a>
+        </div>
+    </div>
+{% endblock %}
